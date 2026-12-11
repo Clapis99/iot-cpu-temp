@@ -1,0 +1,1 @@
+*/2 * * * * /home/ak12isst/test/MartinsMasals/publish.sh >> /home/ak12isst/test/MartinsMasals/publish.log 2>&1
